@@ -203,4 +203,8 @@ To build secure, scalable, and highly automated cloud platforms using **Azure**,
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4FACFE,50:00C2FF,100:0078D4&height=120&section=footer"/>
 
+<p align="center">
+<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/batman.gif" width="550">
+</p>
+
 </p>
